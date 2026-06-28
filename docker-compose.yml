@@ -1,0 +1,8 @@
+services:
+  web-profile:
+    build: .
+    image: zidannarrizki/251572010025-zidanweb:latest
+    container_name: zidan-web-profile-1
+    ports:
+      - "8084:80"
+    restart: always
